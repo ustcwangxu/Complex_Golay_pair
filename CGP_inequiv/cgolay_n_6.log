@@ -1,0 +1,34 @@
+cntpre=: 1
+running time:0hours 0minutes 0.071seconds
+running time:0.000020 hour
+cnt=: 12cnt1=: 9cnt2=: 5cnteq=8
+cntgood=: 3cntxpypeq 3
+rank=: 1ranknum=: 0
+rank=: 2ranknum=: 4
+rank=: 3ranknum=: 0
+rank=: 4ranknum=: 5
+rank=: 5ranknum=: 0
+rank=: 6ranknum=: 0
+rank=: 7ranknum=: 0
+rank=: 8ranknum=: 0
+rank=: 9ranknum=: 0
+rank=: 10ranknum=: 0
+rank=: 11ranknum=: 0
+cntgood: 1
+xz: 000100
+xq: 000010
+yz: 000100
+yq: 010111
+qm: 000111
+cntgood: 2
+xz: 000100
+xq: 001010
+yz: 000100
+yq: 011111
+qm: 000111
+cntgood: 3
+xz: 000010
+xq: 001000
+yz: 000010
+yq: 001111
+qm: 000111

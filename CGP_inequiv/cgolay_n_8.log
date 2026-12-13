@@ -1,0 +1,122 @@
+cntpre=: 3
+running time:0hours 0minutes 0.069seconds
+running time:0.000019 hour
+cnt=: 28cnt1=: 22cnt2=: 10cnteq=20
+cntgood=: 17cntxpypeq 16
+rank=: 1ranknum=: 0
+rank=: 2ranknum=: 0
+rank=: 3ranknum=: 8
+rank=: 4ranknum=: 0
+rank=: 5ranknum=: 0
+rank=: 6ranknum=: 14
+rank=: 7ranknum=: 0
+rank=: 8ranknum=: 0
+rank=: 9ranknum=: 0
+rank=: 10ranknum=: 0
+rank=: 11ranknum=: 0
+rank=: 12ranknum=: 0
+rank=: 13ranknum=: 0
+rank=: 14ranknum=: 0
+rank=: 15ranknum=: 0
+cntgood: 1
+xz: 00000000
+xq: 00010100
+yz: 00000000
+yq: 00011011
+qm: 00001111
+cntgood: 2
+xz: 01011010
+xq: 00011000
+yz: 01011010
+yq: 00010111
+qm: 00001111
+cntgood: 3
+xz: 00000000
+xq: 00010010
+yz: 00000000
+yq: 00011101
+qm: 00001111
+cntgood: 4
+xz: 01011010
+xq: 00001100
+yz: 01011010
+yq: 00111111
+qm: 00001111
+cntgood: 5
+xz: 00000000
+xq: 00000110
+yz: 00000000
+yq: 00110101
+qm: 00001111
+cntgood: 6
+xz: 01011010
+xq: 00100100
+yz: 01011010
+yq: 00101011
+qm: 00001111
+cntgood: 7
+xz: 00000000
+xq: 00111010
+yz: 00000000
+yq: 00001001
+qm: 00001111
+cntgood: 8
+xz: 00000000
+xq: 00101110
+yz: 00000000
+yq: 00100001
+qm: 00001111
+cntgood: 9
+xz: 01011010
+xq: 00011110
+yz: 01011010
+yq: 00010001
+qm: 00001111
+cntgood: 10
+xz: 00000000
+xq: 00010010
+yz: 01100110
+yq: 00010111
+qm: 00000101
+cntgood: 11
+xz: 01100110
+xq: 00011000
+yz: 01100110
+yq: 00101011
+qm: 00001111
+cntgood: 12
+xz: 01100110
+xq: 00001100
+yz: 01100110
+yq: 00000011
+qm: 00001111
+cntgood: 13
+xz: 01100110
+xq: 00100100
+yz: 01100110
+yq: 00010111
+qm: 00001111
+cntgood: 14
+xz: 01100110
+xq: 00001010
+yz: 01100110
+yq: 00000101
+qm: 00001111
+cntgood: 15
+xz: 00111100
+xq: 00011000
+yz: 00111100
+yq: 00010111
+qm: 00001111
+cntgood: 16
+xz: 00111100
+xq: 00001010
+yz: 00111100
+yq: 00111001
+qm: 00001111
+cntgood: 17
+xz: 00111100
+xq: 00011110
+yz: 00111100
+yq: 00010001
+qm: 00001111

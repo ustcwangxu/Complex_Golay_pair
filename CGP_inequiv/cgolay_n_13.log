@@ -1,0 +1,35 @@
+cntgood: 1cnt: 371
+xp: 0001000100011
+xq: 0000100101010
+yp: 0100010001001
+yq: 0011101001101
+程序运行时间：0 小时 0 分钟 0.064 秒
+程序运行时间：0.000018 小时
+cnt=: 464cnt1=: 324cnt2=: 16
+cntgood=: 1cntxpypeq 0
+rank=: 1ranknum=: 0
+rank=: 2ranknum=: 0
+rank=: 3ranknum=: 0
+rank=: 4ranknum=: 0
+rank=: 5ranknum=: 0
+rank=: 6ranknum=: 0
+rank=: 7ranknum=: 0
+rank=: 8ranknum=: 0
+rank=: 9ranknum=: 0
+rank=: 10ranknum=: 0
+rank=: 11ranknum=: 0
+rank=: 12ranknum=: 16
+rank=: 13ranknum=: 0
+rank=: 14ranknum=: 0
+rank=: 15ranknum=: 60
+rank=: 16ranknum=: 216
+rank=: 17ranknum=: 32
+rank=: 18ranknum=: 0
+rank=: 19ranknum=: 0
+rank=: 20ranknum=: 0
+rank=: 21ranknum=: 0
+rank=: 22ranknum=: 0
+rank=: 23ranknum=: 0
+rank=: 24ranknum=: 0
+rank=: 25ranknum=: 0
+cntpre=: 4
