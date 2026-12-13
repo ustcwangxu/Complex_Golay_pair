@@ -1,0 +1,19 @@
+cntgood: 1cnt: 2
+xp: 00011
+xq: 00001
+yp: 01001
+yq: 01100
+程序运行时间：0 小时 0 分钟 0.063 秒
+程序运行时间：0.000018 小时
+cnt=: 2cnt1=: 2cnt2=: 1
+cntgood=: 1cntxpypeq 0
+rank=: 1ranknum=: 0
+rank=: 2ranknum=: 0
+rank=: 3ranknum=: 0
+rank=: 4ranknum=: 1
+rank=: 5ranknum=: 1
+rank=: 6ranknum=: 0
+rank=: 7ranknum=: 0
+rank=: 8ranknum=: 0
+rank=: 9ranknum=: 0
+cntpre=: 4

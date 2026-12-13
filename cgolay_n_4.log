@@ -1,0 +1,24 @@
+cntpre=: 1
+running time:0hours 0minutes 0.058seconds
+running time:0.000016 hour
+cnt=: 3cnt1=: 2cnt2=: 2cnteq=2
+cntgood=: 2cntxpypeq 2
+rank=: 1ranknum=: 2
+rank=: 2ranknum=: 0
+rank=: 3ranknum=: 0
+rank=: 4ranknum=: 0
+rank=: 5ranknum=: 0
+rank=: 6ranknum=: 0
+rank=: 7ranknum=: 0
+cntgood: 1
+xz: 0000
+xq: 0010
+yz: 0000
+yq: 0001
+qm: 0011
+cntgood: 2
+xz: 0110
+xq: 0000
+yz: 0110
+yq: 0011
+qm: 0011
